@@ -1,0 +1,156 @@
+* {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body { 
+    background-image: url("./ChatGPT\ Image\ 25\ de\ mai.\ de\ 2026\,\ 10_38_16.png");
+    background-size: 600px 600px;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-position: 920px;
+    background-color: #000000;
+}
+
+.Titulo {
+    color: #ffffff;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+}
+
+.subtitulo {
+    color: #02ff24;
+    font-size: 43px;
+    margin-top: 70px;
+    margin: 40px;
+    display:flex;
+}
+
+.caixa {
+    background-color: #ffffff;
+    width: 35%;
+    height: 265px;
+    display: flex;
+    flex-direction: column;
+    margin-right: 910px;
+    border-radius: 15px;
+
+}
+
+.caixa1 {
+    background-color: #ffffff;
+    width: 35%;
+    height: 132px;
+    display: flex;
+    flex-direction: column;
+    margin-right: 910px;
+    margin-top: 10px;
+    border-radius: 15px;
+}
+
+.servico {
+    color: #000000;
+    font-size: 20px;
+    margin: 3px;
+    font-weight: bold;
+    text-align: left;
+    width: 98%;
+}
+.identidade {
+    color: #02ff24;
+    font-size: 43px;
+    margin-top: 15px;
+    display:flex;
+    font-weight: bold;
+}
+
+.servico1 {
+    color: #000000;
+    font-size: 20px;
+    margin: 3px;
+    font-weight: bold;
+    text-align: left;
+    width: 98%;
+    margin-top: 35px;
+    position: absolute;
+}
+
+.servico2 {
+    color: #000000;
+    font-size: 20px;
+    margin: 3px;
+    font-weight: bold;
+    text-align: left;
+    width: 98%;
+    margin-top: 70px;
+    position: absolute;
+}
+
+.servico3 {
+    color: #000000;
+    font-size: 20px;
+    margin: 3px;
+    font-weight: bold;
+    text-align: left;
+    width: 98%;
+    margin-top: 102px;
+    position: absolute;
+}
+
+.horario {
+    color: #00ff22;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+    margin-right: 770px;
+    padding-top: 10px;
+}
+
+.telefone {
+    color: #ffffff;
+    font-size: 40px;
+    display:flex;
+    font-weight: bold;
+    margin-left: 1040px;
+    width: 100%;
+}
+
+.hotmail {
+    color: #ffffff;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+    margin-left: 1090px;
+    width: 100%;
+}
+
+.endereco {
+    color: #ffffff;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+    margin-left:1090px;
+    width: 100%;
+}
+
+.endereco1 {
+    color: #ffffff;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+    margin-left: 960px;
+    width: 100%;
+}
+
+.cnpj {
+    color: #ffffff;
+    font-size: 22px;
+    display:flex;
+    font-weight: bold;
+    margin-left: 1070px;
+}
